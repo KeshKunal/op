@@ -1,0 +1,15 @@
+
+{
+  "name": "op404",
+  "version": "1.0.0",
+  "description": "A CLI to download or display text files from GitHub",
+  "type": "module",
+  "bin": {
+    "op": "./bin/op.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["cli", "github", "terminal"],
+  "license": "MIT"
+}
