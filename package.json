@@ -1,7 +1,7 @@
 
 {
   "name": "op404",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A CLI to download or display text files from GitHub",
   "type": "module",
   "bin": {

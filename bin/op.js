@@ -20,14 +20,13 @@ OP - GitHub File Viewer
 
 Usage:
   op list
-  op closure
-  op crud_html
-  op crud_js
+  op <file> [output]
   op d <file> [output]
 
 Examples:
-  npx @keshkunal/op d closure
-  npx @keshkunal/op d crud_html page.html
+  npx op404 closure
+  npx op404 d closure
+  npx op404 crud_html page.html
 `);
     return;
   }
@@ -59,12 +58,16 @@ Examples:
     }
 
     const content = await response.text();
+    const outputPath = isDownload
+      ? process.argv[4] || filename
+      : process.argv[3] || filename;
+    await writeFile(outputPath, content, "utf8");
+
     if (isDownload) {
-      const outputPath = process.argv[4] || filename;
-      await writeFile(outputPath, content, "utf8");
       console.log(`Downloaded ${filename} to ${outputPath}`);
     } else {
       console.log(content);
+      console.log(`\nDownloaded ${filename} to ${outputPath}`);
     }
   } catch (error) {
     console.error("Unable to retrieve file:", error.message);
