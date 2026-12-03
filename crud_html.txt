@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory Low Stock Tracker</title>
+</head>
+<body>
+  <h1>Inventory Low Stock Tracker</h1>
+  <!-- TODO: a form that sends the item details to POST /items -->
+  <form method="post" action="/items">
+    <p>
+      <label for="itemId">Item ID</label>
+      <input id="itemId" name="itemId" type="text" required>
+    </p>
+    <p>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+    </p>
+    <p>
+      <label for="price">Price</label>
+      <input id="price" name="price" type="number" step="any" required>
+    </p>
+    <p>
+      <label for="quantity">Quantity</label>
+      <input id="quantity" name="quantity" type="number" step="1" required>
+    </p>
+    <button type="submit">Add item</button>
+  </form>
+</body>
+</html>
