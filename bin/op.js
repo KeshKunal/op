@@ -8,7 +8,8 @@ const BASE_URL =
 const FILES = {
   closure: "closure.txt",
   crud_html: "crud_html.txt",
-  crud_js: "crud_js.txt"
+  crud_js: "crud_js.txt",
+  crud: "crud.js"
 };
 
 const command = process.argv[2];
@@ -27,6 +28,7 @@ Examples:
   npx op404 closure
   npx op404 d closure
   npx op404 crud_html page.html
+  npx op404 crud app.js
 `);
     return;
   }
